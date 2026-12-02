@@ -1,5 +1,5 @@
 context:
-  version: "0.36.1"
+  version: "0.37.0"
 
 package:
   name: iwe
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/iwe-org/iwe/archive/refs/tags/iwe-v${{ version }}.tar.gz
-  sha256: ac2f929880aac6413ba201cbdc03b0bf8a1ef4c862d79fdbdaab231e3125a7b0
+  sha256: 86b4fceac3c90f10cdab4c20ded011782d58e9a2735e8057a43a784894db91aa
 
 build:
   number: 0
